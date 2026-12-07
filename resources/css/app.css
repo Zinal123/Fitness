@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Alpine hides x-cloak elements until it has initialised, so they never flash. */
+[x-cloak] {
+    display: none !important;
+}
